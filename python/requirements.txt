@@ -1,0 +1,9 @@
+flask
+opencv-python
+numpy
+matplotlib
+scikit-learn
+tensorflow
+pandas
+scipy
+joblib

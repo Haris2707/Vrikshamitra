@@ -1,0 +1,181 @@
+/* Home layout */
+.home {
+  margin: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* Home Left & Right sections */
+.homeRightLeft-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 20px; /* Added spacing for a better layout */
+}
+
+.homeRight-main,
+.homeLeft-main {
+  width: 48%; /* Adjusted width for side-by-side layout */
+  min-height: 470px;
+  background-color: rgb(182, 203, 172);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+/* For the middle section */
+.homeMiddle-main {
+  width: 100%;
+  height: 700px;
+  background-color: #f4f4f4;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+/* Responsive media query */
+@media screen and (max-width: 768px) {
+  .home {
+    flex-direction: column;
+    align-items: center;
+  }
+  .homeRightLeft-wrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .homeMiddle-main {
+    width: 90%;
+    height: auto;
+  }
+  .homeRight-main, .homeLeft-main {
+    max-width: 100%;
+    width: 90%; /* Stacked layout on small screens */
+  }
+}
+
+/* Custom scrollbar for WebKit browsers */
+.home-middle::-webkit-scrollbar {
+  width: 4px;
+}
+
+.home-middle::-webkit-scrollbar-track {
+  background: #999999;
+}
+
+.home-middle::-webkit-scrollbar-thumb {
+  background: #999999;
+  border-radius: 10px;
+}
+
+.home-middle::-webkit-scrollbar-thumb:hover {
+  background: #999999;
+}
+
+.home-middle {
+  scrollbar-width: thin;
+  scrollbar-color: #999999 #f1f1f1;
+}
+
+/* Slideshow styles */
+.slideshow {
+  margin: 0 auto;
+  overflow: hidden;
+  max-width: 500px;
+}
+
+.slideshowSlider {
+  white-space: nowrap;
+  transition: ease 1000ms;
+}
+
+.slide {
+  display: inline-block;
+  height: 300px;
+  width: 100%;
+  border-radius: 40px;
+}
+
+.slide img {
+  border-radius: 20px;
+  height: 300px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.slideshowDots {
+  text-align: center;
+}
+
+.slideshowDot {
+  display: inline-block;
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 15px 7px 0px;
+  background-color: #fffdfd;
+}
+
+.slideshowDot.active {
+  background-color: #6a0dad;
+}
+
+/* For the HomeLeft section */
+.homeLeft {
+  background-color: rgb(182 203 172);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.homeLeft textarea {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  width: 100%;
+  font-family: 'Arial', sans-serif;
+}
+
+.homeLeft input[type="file"] {
+  margin-bottom: 10px;
+  display: block;
+}
+
+.homeLeft .media-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.homeLeft .delete-btn {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  cursor: pointer;
+}
+
+.homeLeft button {
+  display: block;
+  margin: 0 auto;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: green;
+  color: white;
+  cursor: pointer;
+}
+
+.homeLeft button:hover {
+  background-color: darkgreen;
+}

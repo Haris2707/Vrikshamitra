@@ -1,0 +1,118 @@
+.login-signup {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  background-image: linear-gradient(45deg, #4CAF50, #FFD700); /* Colorful gradient background */
+  background-size: cover;
+  background-position: center;
+  color: white;
+  font-family: 'Arial', sans-serif;
+  padding: 20px;
+}
+
+.login-signup .logo-section {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-signup .logo {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.login-signup .brand-name {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.login-signup .form-container {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 40px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease-in-out;
+}
+
+.login-signup .form-group {
+  margin-bottom: 20px;
+}
+
+.login-signup .form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.login-signup .form-group input,
+.login-signup .form-group select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.login-signup .submit-button {
+  background-color: #FF5733;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  width: 100%;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.login-signup .submit-button:hover {
+  background-color: #ff3b00;
+}
+
+.login-signup .toggle-text {
+  margin-top: 15px;
+  color: #bbb;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.login-signup .toggle-text:hover {
+  color: white;
+}
+
+.login-signup .skip-button {
+  margin-top: 10px;
+  background-color: #cccccc;
+  color: black;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: background-color 0.3s ease-in-out;
+  width: 100%;
+}
+
+.login-signup .skip-button:hover {
+  background-color: #bbb;
+}
+
+@media (max-width: 480px) {
+  .login-signup .form-container {
+    width: 95%;
+  }
+}
+
+.login-signup .form-group input[type="file"] {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
